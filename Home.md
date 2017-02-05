@@ -7,27 +7,34 @@ It calculates some useful economic information for countries and goods presented
 
 # How do I run it?
 **TODO**
+
 Please read README.md in repository home for instructions.
 
 # What are those columns?
 
 ## For countries:
 
-- GDP is total value of goods produced in country, in pounds (it's not [GDP] actually, just total supply of goods)
-- GDP per capita is GDP per 100'000 citizens, in pounds
-- Gold income is total value of precious metals mined in country, in pounds
-- Unemployment rates are given for GRO and factory workers, respectively
+- **Total supply** is total amount of goods produced according to the game calculations.
+- **Actual supply** is total amount of goods produced in that country and sold on the market, according to game calculations. 
+- **GDP** is a [GDP] of a country, i.e. total value of goods sold (calculated manually) less factories and artisans stockpiles
+- **GDP per capita** is GDP per 100'000 citizens, in pounds
+- **Actual supply with deductions** is actual supply less stockpiles.
+- **Gold income** is total value of precious metals mined in country, in pounds
+- **Unemployment rates** are given for GRO and factory workers, respectively
+
+Note that actual supply with deductions differs a little from GDP, which means that some numbers the game provide are weird.
 
 ## For products:
-- Supply is how much was produced
-- Consumption is how much was bought
-- Affordable is the real demand for good 
-- Max demand **???**
-- Base price is specified in game price
-- Min and max prices are 20% and 500% of base price, respectively
-- Trend **???**
-- Overproduced is demand/supply (if greater than 100%, then some fraction of produced good was destroyed)
-- Inflation is market price / base price
+- **GDP** is (supply - stockpiles)
+- **Supply** is how much was produced
+- **Consumption** is how much was bought
+- **Affordable** is the real demand for good 
+- **Max demand** **???**
+- **Base price** is specified in game price
+- **Min and max prices** are 20% and 500% of base price, respectively
+- **Trend** is the last price change
+- **Overproduced** is demand/supply (if greater than 100%, then some fraction of produced good was destroyed)
+- **Inflation** is market price / base price
 
 
 [GDP]: https://en.wikipedia.org/wiki/Gross_domestic_product
