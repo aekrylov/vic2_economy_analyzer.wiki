@@ -5,10 +5,14 @@ Economy analyzer is a handy tool for analyzing world economy for your saved game
 
 It calculates some useful economic information for countries and goods presented in game and can show charts.
 
-# How do I run it?
+# How do I use it?
 **TODO**
 
-Please read README.md in repository home for instructions.
+Please read [README.md][readme] in repository home for instructions on how to run.
+
+All the table rows are double-clickable, all the piechart slices are single-clickable.
+
+You can sort tables. For countries table you can hide/unhide columns using little plus sign to the right of the table.
 
 # What are those columns?
 
@@ -38,3 +42,4 @@ Note that actual supply with deductions differs a little from GDP, which means t
 
 
 [GDP]: https://en.wikipedia.org/wiki/Gross_domestic_product
+[readme]: https://github.com/aekrylov/vic2_economy_analyzer/blob/master/README.md
