@@ -1,14 +1,17 @@
-
-
 # What is it?
 Economy analyzer is a handy tool for analyzing world economy for your saved games.
 
 It calculates some useful economic information for countries and goods presented in game and can show charts.
 
 # How do I use it?
-**TODO**
 
-Please read [README.md][readme] in repository home for instructions on how to run.
+Please read [README.md][readme] for instructions on how to run.
+
+# What can it do?
+
+1. Display various information about countries
+2. Display various information about products (by clicking on Goods button)
+3. [[Track game history|Watchers]]
 
 All the table rows are double-clickable, all the piechart slices are single-clickable.
 
