@@ -12,6 +12,7 @@ Please read [README.md][readme] for instructions on how to run.
 1. Display various information about countries
 2. Display various information about products (by clicking on Goods button)
 3. [[Track game history|Watchers]]
+4. [[Export data to CSV|Data export]]
 
 All the table rows are double-clickable, all the piechart slices are single-clickable.
 
